@@ -8,7 +8,7 @@
 
 很多用户习惯在手机系统 **“设置”** 顶部的 iCloud 账户处直接退出并登录外区账号，这种操作极易触发安全风控并导致 iCloud 资料同步冲突。
 
-* **安全操作规范**：
+- **安全操作规范**：
   1. 保持手机系统 **“设置”** 顶部的国内主力账号不动；
   2. 返回桌面打开 **App Store**，点击右上角个人头像，拉到底部选择 **“退出登录”**；
   3. 回到页面顶部登录海外地区 Apple ID，仅用于应用下载与更新。
@@ -33,12 +33,20 @@
 
 ---
 
-## 四、 完整图文排错文档归档
+## 四、 分地区商店专属排错笔记（持续更新）
+
+针对不同国家与地区 App Store 的锁区机制、年龄核验及支付限制，可查阅以下分地区排查文档：
+
+- [iOS 日服与韩服 App Store 手游下载报错及锁区排查指南](docs/jp-kr-appstore-game-troubleshooting.md)
+
+---
+
+## 五、 完整图文排错文档归档
 
 更多关于苹果账号安全锁定解除、礼品卡充值及各区生态对比的详细图文说明，可查阅以下归档页面：
 
-* [Apple ID 显示已停用或出于安全原因已被锁定解除步骤](https://www.id168.store/guides/fix-apple-id-locked)
-* [切换美区 Apple ID 后 App Store 无法连接完整排查方案](https://www.id168.store/guides/app-store-cannot-connect-fix)
-* [美区 Apple ID 礼品卡充值与免税州地址设置教程](https://www.id168.store/guides/us-apple-id-gift-card-recharge)
-* [2026 美区 Apple ID 防封防锁定与安全登录完整指南](https://www.id168.store/guides/apple-id-anti-ban)
-* [ID168Store 跨境账号与 iOS 技术教程归档首页](https://www.id168.store/)
+- [Apple ID 显示已停用或出于安全原因已被锁定解除步骤](https://www.id168.store/guides/fix-apple-id-locked)
+- [切换美区 Apple ID 后 App Store 无法连接完整排查方案](https://www.id168.store/guides/app-store-cannot-connect-fix)
+- [美区 Apple ID 礼品卡充值与免税州地址设置教程](https://www.id168.store/guides/us-apple-id-gift-card-recharge)
+- [2026 美区 Apple ID 防封防锁定与安全登录完整指南](https://www.id168.store/guides/apple-id-anti-ban)
+- [ID168Store 跨境账号与 iOS 技术教程归档首页](https://www.id168.store/)
