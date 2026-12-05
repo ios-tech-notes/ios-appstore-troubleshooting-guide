@@ -38,6 +38,7 @@
 针对不同国家与地区 App Store 的锁区机制、年龄核验及支付限制，可查阅以下分地区排查文档：
 
 - [iOS 日服与韩服 App Store 手游下载报错及锁区排查指南](docs/jp-kr-appstore-game-troubleshooting.md)
+- [美区 Apple ID 免税州账单地址设置与 Shadowrocket 下载排查指南](docs/us-appstore-tax-free-billing-guide.md)
 
 ---
 
